@@ -1,0 +1,34 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+
+# Packaging artifacts
+*.egg-info/
+dist/
+build/
+
+# Pytest cache
+.pytest_cache/
+
+# OS junk
+.DS_Store
+Thumbs.db
+.idea/
+
+# Editor files
+.vscode/
+
+# Python cache (edge cases)
+*.pyo
+
+# Coverage / test artifacts
+.coverage
+htmlcov/
+.coverage.*
+
+# Jupyter notebooks
+.ipynb_checkpoints/
